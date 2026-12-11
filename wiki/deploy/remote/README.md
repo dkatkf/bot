@@ -1,3 +1,5 @@
+> **선택적 독립 서비스 방식 (관리자 설치 필요)**: 현재 기본 Discord Cog는 [bot-managed 모드](../BOT_MANAGED.md)를 사용합니다. 아래 sudo 트리거는 이전 구현의 설명이며 현재 Cog와 직접 연결되지 않습니다. 두 방식은 동일 포트를 공유하므로 동시에 실행하지 마세요.
+
 # Discord에서 Wiki 원격 배포
 
 !deploy_dash 명령은 이름과 달리 **Wiki만** 배포합니다.

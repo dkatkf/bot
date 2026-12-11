@@ -1,7 +1,7 @@
 # Tarak Wiki — Phase 1
 
-기존 Discord 봇과 독립적으로 실행되는 읽기 전용 Wiki 초기 버전입니다.
-기존 봇의 실행 코드 및 권한 설정을 변경하지 않습니다.
+읽기 전용 Wiki 초기 버전입니다. 독립 실행 및 봇 관리형 배포를 지원합니다.
+봇 관리형 모드는 운영체제 관리자 권한을 변경하지 않습니다.
 
 ## 로컬 실행 (레포지토리 루트에서)
 
@@ -22,8 +22,9 @@ python -m venv .venv
 
 ## 운영 배포
 
-[systemd 설치, 업데이트, DNS/HTTPS 설정](deploy/README.md)을 참조하세요.
-운영 서버에서 관리자의 승인을 얻어 독립 서비스로 배포합니다.
+기본 Discord 배포 방식: [관리자 권한 없이 Wiki 배포](deploy/BOT_MANAGED.md).
+독립 서비스가 필요한 경우: [systemd 설치, 업데이트, DNS/HTTPS 설정](deploy/README.md).
+동일 포트에서 두 방식을 동시에 실행하지 마세요.
 
 - 기존 dash.tarakbot.xyz 설정은 그대로 유지합니다.
 - 공개 문서와 공개 정적 리소스만 구현되어 있습니다.
